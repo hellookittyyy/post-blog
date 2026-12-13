@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  line-height: 24px;
+  color: #595959;
+  background: #ffe3ec;
+  margin: 0;
+}
+
+/* Header */
+.header {
+  background: #c2255c;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+  color: white;
+  text-decoration: none;
+}
+
+.logo-heart {
+  color: #ff9fc0;
+}
+
+/* Main */
+.main {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 27px;
+  color: #000000;
+  margin: 0 0 20px;
+}
+
+/* Form */
+.label {
+  display: block;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 5px;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 24px;
+  color: #000000;
+  border: 1px solid #a8a8a8;
+}
+
+.input:focus {
+  outline: 2px solid #f06595;
+  border-color: #f06595;
+}
+
+.textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.errors {
+  margin: 0 0 20px;
+  padding: 12px 12px 12px 32px;
+  color: #c2255c;
+  background: #ffe3ec;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  padding: 8px 20px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 24px;
+  color: white;
+  background: #c2255c;
+  border: 2px solid #c2255c;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #a61e4d;
+  border-color: #a61e4d;
+}
+
+.button-light {
+  color: #c2255c;
+  background: white;
+}
+
+.button-light:hover {
+  color: white;
+}
+
+/* Posts */
+.post-title {
+  font-size: 18px;
+  line-height: 24px;
+  color: #000000;
+  margin: 0 0 5px;
+  overflow-wrap: anywhere;
+}
+
+.post-info {
+  font-size: 12px;
+  margin: 0 0 15px;
+}
+
+.post-author {
+  font-weight: 700;
+  color: #d6336c;
+}
+
+.divider {
+  margin: 0 5px;
+}
+
+.post-description {
+  margin: 0 0 20px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+}

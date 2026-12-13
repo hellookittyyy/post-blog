@@ -1,0 +1,12 @@
+<%- include("partials/header") %>
+
+<section class="card">
+  <h1 class="title">Edit post</h1>
+  <form action="/posts/<%= id %>/edit" method="POST">
+    <%- include("partials/form") %>
+    <button class="button" type="submit">Save</button>
+    <a class="button button-light" href="/">Cancel</a>
+  </form>
+</section>
+
+<%- include("partials/footer") %>

@@ -1,0 +1,37 @@
+<%- include("partials/header") %>
+
+<section class="card">
+  <h1 class="title">New post</h1>
+  <form action="/posts" method="POST">
+    <%- include("partials/form") %>
+    <button class="button" type="submit">Create post</button>
+  </form>
+</section>
+
+<section class="posts">
+  <h2 class="title">All posts (<%= posts.length %>)</h2>
+
+  <% if (posts.length === 0) { %>
+  <p class="empty">No posts yet. Create the first one!</p>
+  <% } %>
+
+  <% posts.forEach((post) => { %>
+  <article class="card post">
+    <h3 class="post-title"><%= post.title %></h3>
+    <p class="post-info">
+      <span class="post-author"><%= post.author %></span>
+      <span class="divider">|</span>
+      <%= post.createdAt.toLocaleDateString("en-GB") %>
+    </p>
+    <p class="post-description"><%= post.description %></p>
+    <div class="post-actions">
+      <a class="button button-light" href="/posts/<%= post.id %>/edit">Edit</a>
+      <form action="/posts/<%= post.id %>/delete" method="POST" onsubmit="return confirm('Delete this post?')">
+        <button class="button button-light" type="submit">Delete</button>
+      </form>
+    </div>
+  </article>
+  <% }) %>
+</section>
+
+<%- include("partials/footer") %>
